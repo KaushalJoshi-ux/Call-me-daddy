@@ -1,0 +1,93 @@
+export default function ShriSavaExportHouse() {
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-24 px-6 bg-zinc-950">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-yellow-500 uppercase tracking-[5px] mb-4">Contact Us</p>
+          <h3 className="text-5xl font-bold mb-6">Let’s Grow Together</h3>
+
+          <p className="text-gray-400 text-lg mb-12">
+            Connect with Shri Sava Export House for wholesale inquiries, export opportunities, and premium mukhwas orders.
+          </p>
+
+          <form onSubmit={handleInquiry}>
+            <div className="grid md:grid-cols-2 gap-6 mb-10">
+              <input
+                type="text"
+                placeholder="Your Name"
+                className="bg-black border border-yellow-700/20 rounded-2xl p-4 outline-none focus:border-yellow-500"
+                required
+              />
+
+              <input
+                type="email"
+                placeholder="Email Address"
+                className="bg-black border border-yellow-700/20 rounded-2xl p-4 outline-none focus:border-yellow-500"
+                required
+              />
+            </div>
+
+            <textarea
+              rows="6"
+              placeholder="Your Message"
+              className="w-full bg-black border border-yellow-700/20 rounded-2xl p-4 outline-none focus:border-yellow-500 mb-8"
+              required
+            />
+
+            <button
+              type="submit"
+              className="bg-yellow-500 hover:bg-yellow-400 text-black px-10 py-4 rounded-full font-semibold transition"
+            >
+              Send Inquiry
+            </button>
+          </form>
+
+          <div className="mt-12 grid md:grid-cols-3 gap-6 text-left">
+            <div className="bg-black border border-yellow-700/20 rounded-3xl p-6">
+              <h4 className="text-xl font-bold mb-3 text-yellow-500">WhatsApp Orders</h4>
+              <p className="text-gray-400">
+                Customers can directly place orders and inquiries through WhatsApp.
+              </p>
+            </div>
+
+            <div className="bg-black border border-yellow-700/20 rounded-3xl p-6">
+              <h4 className="text-xl font-bold mb-3 text-yellow-500">Admin Panel</h4>
+              <p className="text-gray-400">
+                Easily manage products, images, inquiries, and orders without coding.
+              </p>
+            </div>
+
+            <div className="bg-black border border-yellow-700/20 rounded-3xl p-6">
+              <h4 className="text-xl font-bold mb-3 text-yellow-500">Online Orders</h4>
+              <p className="text-gray-400">
+                Customers can browse premium products and place direct online orders.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Floating WhatsApp Button */}
+      <a
+        href={`https://wa.me/${whatsappNumber}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 bg-green-500 hover:scale-105 transition text-white px-5 py-4 rounded-full shadow-2xl z-50"
+      >
+        WhatsApp Us
+      </a>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-yellow-700/20 py-8 text-center text-gray-500 bg-black">
+        <p>
+          © 2026 Shri Sava Export House — Premium Mukhwas Manufacturer & Exporter | Website Ready For Free Hosting, Domain Connection & Admin Panel
+        </p>
+      </footer>
+    </div>
+  );
+}
